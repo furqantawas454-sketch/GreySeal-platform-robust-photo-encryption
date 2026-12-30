@@ -1,0 +1,19 @@
+{
+ "EntS": 2.999941054189976,
+ "EntA": 7.997187036648728,
+ "ChiPassSec": 20.0,
+ "CorrMaxSec": "0.0097",
+ "KeyRejE": 256.0,
+ "KeyRejT": 256.0,
+ "KeyPsnrMax": 7.547747849187443,
+ "NpcrLo": "99.5732",
+ "NpcrHi": "99.6492",
+ "UaciLo": "33.3123",
+ "UaciHi": "33.5934",
+ "SymChLo": "87.31",
+ "SymChHi": "87.77",
+ "PepHT": "$-$0.0035",
+ "PepVT": "$-$0.0018",
+ "PepDT": "0.0018",
+ "PepCellsT": 55296.0
+}

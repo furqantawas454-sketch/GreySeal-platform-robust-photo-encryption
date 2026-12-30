@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Quality of the decrypted photo at equal carrier size.}\label{tab:quality}
+\begin{tabular}{lccccc}
+\toprule
+Scheme & upload only & $q=85$ & $q=75$ & $q=70$ & $q=60$ \\
+\midrule
+BCH25 plain decoder & 20.92 / 0.620 (29) & 19.94 / 0.414 (29) & 18.64 / 0.296 (29) & 18.03 / 0.259 (29) & 16.96 / 0.208 (29) \\
+BCH25 & 20.92 / 0.620 (29) & 16.13 / 0.180 (29) & 15.44 / 0.157 (29) & 15.00 / 0.144 (29) & 14.01 / 0.118 (25) \\
+Cryptagram-like (JPEG) & 30.33 / 0.851 (29) & 30.33 / 0.851 (29) & 30.33 / 0.851 (29) & 30.33 / 0.851 (29) & 30.33 / 0.851 (29) \\
+GreySeal-T & 26.88 / 0.787 (29) & 26.75 / 0.772 (29) & 26.53 / 0.748 (29) & 26.39 / 0.735 (29) & 26.04 / 0.702 (18) \\
+GreySeal-E WebP & 32.58 / 0.886 (29) & 32.58 / 0.886 (29) & 32.58 / 0.886 (29) & 32.58 / 0.886 (29) & 32.58 / 0.886 (29) \\
+GreySeal-E AVIF & 33.37 / 0.904 (29) & 33.37 / 0.904 (29) & 33.37 / 0.904 (29) & 33.37 / 0.904 (29) & 33.37 / 0.904 (29) \\
+GreySeal-E AVIF, $L=16$ & 34.78 / 0.925 (29) & 34.78 / 0.925 (29) & 34.78 / 0.925 (29) & 34.78 / 0.925 (29) & -- (0) \\
+\midrule
+Ideal half size & 29.35 / 0.872 & 29.35 / 0.872 & 29.35 / 0.872 & 29.35 / 0.872 & 29.35 / 0.872 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Mean PSNR (dB) / SSIM against the original photo over the 29 photos that decoded, and in brackets the number of photos accepted out of 29. BCH25 accepts when the CLIP similarity is at least 0.74. GreySeal-T accepts when no region tag fails. GreySeal-E rejects or returns the exact sealed file. Ideal half size: an upper limit for any scheme that delivers half the width and height: the photo reduced to half size and enlarged again, without any channel noise.}
+\end{table}

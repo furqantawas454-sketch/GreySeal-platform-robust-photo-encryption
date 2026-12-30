@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Behaviour of the two modes on harsh platforms.}\label{tab:lowq}
+\begin{tabular}{lcccccc}
+\toprule
+Mode & $q=55$ & $q=50$ & $q=45$ & $q=40$ & $q=35$ & $q=30$ \\
+\midrule
+GreySeal-E, $L=8$ & 33.4 (29) & 33.4 (29) & 33.4 (29) & 33.4 (29) & 30.9 (3) & -- (0) \\
+GreySeal-E, $L=4$ & 31.6 (29) & 31.6 (29) & 31.6 (29) & 31.6 (29) & 31.6 (29) & 31.6 (29) \\
+GreySeal-T, $D=6$ & 25.8 (4, 3\%) & 25.7 (0, 6\%) & 25.4 (0, 18\%) & 24.9 (0, 36\%) & 24.5 (0, 56\%) & -- \\
+GreySeal-T, $D=8$ & 25.8 (24, 0\%) & 25.7 (18, 1\%) & 25.4 (7, 4\%) & 24.9 (0, 11\%) & 24.6 (0, 17\%) & -- \\
+GreySeal-T, $D=12$ & 25.9 (26, 0\%) & 25.7 (21, 1\%) & 25.4 (12, 2\%) & 24.9 (12, 5\%) & 24.4 (6, 8\%) & -- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Mean PSNR (dB) of the decrypted photo at full size over the photos that decoded. Exact mode: in brackets the number of photos out of 29 that were returned exactly (all others were rejected). Tolerant mode: number of photos with no region marked, and the mean share of regions marked by honest noise.}
+\end{table}

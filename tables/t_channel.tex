@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Change of carrier values after one platform recompression.}\label{tab:channel}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+& \multicolumn{5}{c}{Standard deviation of the change (grey levels)} & \multicolumn{3}{c}{Symbol error rate} \\ \cmidrule(lr){2-6}\cmidrule(lr){7-9}
+$q$ & RGB, plain & RGB, smoothed & Grey $1\times1$ & Grey $2\times2$ & Max & $L=4$ & $L=8$ & $L=16$ \\
+\midrule
+95 & 4.0 & 31.3 & 2.0 & 0.52 & 2.8 & 0 & 0 & 0 \\
+90 & 10.1 & 32.2 & 4.8 & 1.20 & 6.2 & 0 & 0 & 0 \\
+85 & 11.6 & 33.3 & 5.9 & 1.54 & 7.8 & 0 & 0 & 0 \\
+80 & 16.4 & 35.3 & 8.1 & 2.08 & 10.0 & 0 & 0 & 2.1e$-$4 \\
+75 & 18.8 & 37.9 & 9.6 & 2.49 & 13.0 & 0 & 0 & 2.3e$-$3 \\
+70 & 22.1 & 40.7 & 11.6 & 2.93 & 15.0 & 0 & 0 & 6.9e$-$3 \\
+60 & 28.3 & 46.6 & 15.2 & 3.89 & 18.5 & 0 & 1.4e$-$5 & 3.7e$-$2 \\
+50 & 34.1 & 51.1 & 18.7 & 4.76 & 24.8 & 0 & 5.6e$-$4 & 9.1e$-$2 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Random carriers of 768$\times$1152 pixels saved at quality 95 and recompressed at quality $q$. RGB: one value per $2\times2$ block in each colour as in \cite{boldyreva2026}{,} read with their decoder; plain = platform decoder without colour smoothing{,} smoothed = libjpeg default. Grey: one value per pixel or per $2\times2$ cell; Max = largest change of a $2\times2$ cell. Symbol errors among 221{,}184 cells with $L$ grey levels.}
+\end{table}

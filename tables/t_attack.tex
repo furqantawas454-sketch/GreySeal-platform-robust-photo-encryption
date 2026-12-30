@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Share of honest and forged photos that BCH25 accepts.}\label{tab:attack}
+\begin{tabular}{lrrrrrr}
+\toprule
+& & & \multicolumn{3}{c}{Accepted (\%)} & \\ \cmidrule(lr){4-6}
+Case & Photos & Mean sim. & $\tau=0.74$ & $\tau=0.80$ & $\tau=0.90$ & AUC \\
+\midrule
+Honest, upload only & 229 & 0.951 & 100.0 & 99.6 & 94.3 & -- \\
+Honest, $q=85$, plain decoder & 229 & 0.920 & 100.0 & 99.6 & 77.7 & -- \\
+Honest, $q=85$, smoothing decoder & 229 & 0.878 & 98.7 & 93.0 & 35.8 & -- \\
+\midrule
+F1 dark box over the centre & 229 & 0.774 & 74.2 & 40.2 & 0.9 & 0.981 \\
+F2 word ``FAKE'' added & 229 & 0.787 & 76.0 & 44.5 & 3.5 & 0.964 \\
+F3 upper half brighter & 229 & 0.857 & 96.9 & 86.9 & 23.1 & 0.855 \\
+F4 patch of another photo$^{*}$ & 229 & 0.837 & 93.0 & 76.9 & 14.0 & 0.899 \\
+\midrule
+Receipts, honest & 50 & 0.771 & 86.0 & 12.0 & 0.0 & -- \\
+F5 receipts, total changed$^{*}$ & 50 & 0.768 & 80.0 & 12.0 & 0.0 & 0.539 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize 229 photos (24 Kodak, 5 USC-SIPI, 200 COCO) and 50 synthetic receipts. Edits are made on the uploaded ciphertext, then the platform recompresses at $q=85$ (plain decoder, the case most favourable to BCH25). $^{*}$Known plaintext: the attacker knows the original pixels of the edited area. Mean sim.: CLIP cosine similarity to the sent feature. AUC: how well the similarity separates honest from forged photos (1 = perfectly). $\tau=0.74$ is the threshold chosen in \cite{boldyreva2026}. The released code accepts 100\% in every row, because it does not use the similarity.}
+\end{table}
