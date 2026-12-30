@@ -1,6 +1,6 @@
 # GreySeal: encrypted photos that survive the JPEG recompression of photo platforms
 
-Code for the paper *(title to be added)* by Furqan Ahmad.
+Code for the paper *GreySeal: Bit-Exact Authenticated Encryption of Photos That Survives Platform JPEG Recompression* by Furqan Ahmad.
 
 The repository has two parts:
 
